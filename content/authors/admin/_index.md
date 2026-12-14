@@ -102,8 +102,8 @@ work:
     summary: |
       Work on Multimedia Interaction Perception Society laboratory, Department of Computer Science, University of Milan. My Research focuses on Serious Games design, Game-Human and Human-Computer Interaction, Color measurement and perception.
     button:
-    text: 'MIPS website'
-    url: 'https://mips.di.unimi.it/'
+      text: 'MIPS website'
+      url: 'https://mips.di.unimi.it/'
   - position: Visiting Post-doc
     company_name: CitechCare, University of Leiria
     date_start: 2026-11-08
@@ -111,8 +111,8 @@ work:
     summary: |
       I worked one month as Visiting researcher at CitechCare. My research focused on developing the Project Relief Journey with CitechCare Innovative Center of Polytechnic Universaity of Leiria.
     button:
-    text: 'CitechCare website'
-    url: 'https://citechcare.ipleiria.pt/'
+      text: 'CitechCare website'
+      url: 'https://citechcare.ipleiria.pt/'
   - position: Post-doc
     company_name: University of Milan
     #company_url: ''
