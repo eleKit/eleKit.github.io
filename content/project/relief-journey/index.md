@@ -1,6 +1,6 @@
 ---
 title: Relief Journey
-date: 2025-01-01
+date: 2024-12-01
 external_link: https://citechcare.ipleiria.pt/projects/health-promotion-and-care/relief-journey-a-hybrid-serious-game-to-support-individuals-with-chronic-pain/
 tags:
   - Serious Games
