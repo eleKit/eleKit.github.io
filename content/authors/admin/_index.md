@@ -100,7 +100,7 @@ work:
     company_name: MIPS lab, University of Milan
     date_start: 2025-12-01
     summary: |
-      Work on Multimedia Interaction Perception Society laboratory (MIPS lab), Department of Computer Science, University of Milan. My Research focuses on Serious Games design, Game-Human and Human-Computer Interaction, Color measurement and perception.
+      Work at Multimedia Interaction Perception Society (MIPS lab), Department of Computer Science, University of Milan. My Research focuses on Serious Games design, Game-Human and Human-Computer Interaction, Color measurement and perception.
     button:
       text: 'MIPS website'
       url: 'https://mips.di.unimi.it/'
@@ -121,7 +121,7 @@ work:
     date_start: 2023-12-01
     date_end: 2025-11-30
     summary: |
-      Work at Applied Intelligent Systems Laboratory (Ais-Lab) Department of Computer Science, University of Milan. Work on AIRCA Project. The general objective of this project is to equip a NAO robotic agent with the ability to choose and modulate actions to maximize the involvement of the human partner in a joint action game scenario characterized by a sequence of complementary actions.
+      Work at Applied Intelligent Systems Laboratory (Ais-Lab), Department of Computer Science, University of Milan. Work on AIRCA Project. The general objective of this project is to equip a NAO robotic agent with the ability to choose and modulate actions to maximize the involvement of the human partner in a joint action game scenario characterized by a sequence of complementary actions.
     button:
       text: 'Airca website'
       url: 'https://airca.di.unimi.it'
