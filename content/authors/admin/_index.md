@@ -142,6 +142,7 @@ work:
 #   Begin multi-line `summary` with YAML's `|` or `|2-` multi-line prefix and indent 2 spaces below.
 awards:
   - title: Confalonieri post-doc runner up price
+    awarder: Foundation Confalonieri
     date: '2026-04-01'
     summary: |
       I received a 4.000€ price from Foundation Confalonieri to pursue my research on Relief Journey project.
