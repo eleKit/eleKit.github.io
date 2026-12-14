@@ -98,12 +98,30 @@ education:
 work:
   - position: Post-doc
     company_name: University of Milan
+    date_start: 2025-12-01
+    summary: |
+      Work on Multimedia Interaction Perception Society laboratory, Department of Computer Science, University of Milan. My Research focuses on Serious Games design, Game-Human and Human-Computer Interaction, Color measurement and perception.
+    button:
+    text: 'MIPS website'
+    url: 'https://mips.di.unimi.it/'
+  - position: Visiting Post-doc
+    company_name: CitechCare, University of Leiria
+    date_start: 2026-11-08
+    date_end: 2026-12-06
+    summary: |
+      I worked one month as Visiting researcher at CitechCare. My research focused on developing the Project Relief Journey with CitechCare Innovative Center of Polytechnic Universaity of Leiria.
+    button:
+    text: 'CitechCare website'
+    url: 'https://citechcare.ipleiria.pt/'
+  - position: Post-doc
+    company_name: University of Milan
     #company_url: ''
     #company_logo: ''
 #    date_start: 2019-02-01
     date_start: 2023-12-01
+    date_end: 2025-11-30
     summary: |
-      Work on AIRCA Project. The general objective of this project is to equip a NAO robotic agent with the ability to choose and modulate actions to maximize the involvement of the human partner in a joint action game scenario characterized by a sequence of complementary actions.
+      Work at Applied Intelligent Systems LaboratoryDepartment of Computer Science, University of Milan. Work on AIRCA Project. The general objective of this project is to equip a NAO robotic agent with the ability to choose and modulate actions to maximize the involvement of the human partner in a joint action game scenario characterized by a sequence of complementary actions.
     button:
       text: 'Airca website'
       url: 'https://airca.di.unimi.it'
@@ -123,6 +141,10 @@ work:
 #   Only `title`, `awarder`, and `date` are required.
 #   Begin multi-line `summary` with YAML's `|` or `|2-` multi-line prefix and indent 2 spaces below.
 awards:
+  - title: Confalonieri post-doc runner up price
+    date: '2026-04-01'
+    summary: |
+      I received a 4.000€ price from Foundation Confalonieri to pursue my research on Relief Journey project.
   - title: The stories we are
     url: https://francescoeconomy.org/find-out-all-the-winning-works-of-the-eof-2023-contest/
     date: '2023-10-06'
