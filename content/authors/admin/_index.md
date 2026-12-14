@@ -109,7 +109,7 @@ work:
     date_start: 2026-11-08
     date_end: 2026-12-06
     summary: |
-      I worked one month as Visiting researcher at CitechCare. My research focused on developing the Project Relief Journey with CitechCare Innovative Center of Polytechnic Universaity of Leiria.
+      I worked one month as Visiting researcher at CitechCare. My research focused on developing the Project Relief Journey with CitechCare Innovative Center of Polytechnic University of Leiria.
     button:
       text: 'CitechCare website'
       url: 'https://citechcare.ipleiria.pt/'
