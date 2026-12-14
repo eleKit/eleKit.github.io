@@ -53,7 +53,7 @@ interests:
 
 education:
   - area: PhD Computer Science
-    institution: University of Milan 
+    institution: Ais-Lab, University of Milan 
     date_start: 2019-11-01
     date_end: 2023-11-28
     summary: |
