@@ -13,4 +13,5 @@ publishDate: '2026-12-14T09:47:46.282254Z'
 publication_types:
 - paper-conference
 publication: '*International Conference on Games and Learning Alliance*'
+doi: 10.1007/978-3-032-44529-2_23
 ---

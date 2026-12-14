@@ -17,4 +17,5 @@ publication_types:
 - paper-conference
 publication: '*2026 IEEE 35th International Conference on Robot and Human Interactive
   Communication (RO-MAN)*'
+doi: 10.1109/RO-MAN72286.2026.11715007
 ---
