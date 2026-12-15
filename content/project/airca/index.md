@@ -8,6 +8,6 @@ tags:
   - ASC
 ---
 
-I'm currently working on the project AIRCA: Action Interaction between Humanoid Robots and Children with Autism Spectrum Conditions (ASC) within a social context, Project partially funded by PRIN2022
+Project AIRCA: Action Interaction between Humanoid Robots and Children with Autism Spectrum Conditions (ASC) within a social context, Project partially funded by PRIN2022
 
 <!--more-->
